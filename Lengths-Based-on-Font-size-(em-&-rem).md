@@ -16,3 +16,5 @@ If you use em for font size, like in the example below, the font-size will be 3 
 
 Now, talking about the rem, it will ALWAYS use root font size as a reference for both lenghts and font-sizes.
 
+"It is nice to have lenghts based on font-size because with that can build robust response layout, because just by changing the font-size, it automatically change the lenghts".
+
