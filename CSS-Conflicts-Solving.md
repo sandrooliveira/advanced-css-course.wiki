@@ -6,22 +6,30 @@ Welcome to the advanced-css-course wiki!
 
   CSS can be retrieved from different sources
 
-  1- Author
-    The developer who changes the style via CSS file.
+  1. Author
+     The developer who changes the style via CSS file.
 
-  2- User 
-    Example: When the user changes the font-size in the browser
+  2. User 
+     Example: When the user changes the font-size in the browser
 
-  3- Browser(user agent)
-    Default declaration by the browse (e.g Links are by default blue and underlined).
+  3. Browser(user agent)
+     Default declaration by the browse (e.g Links are by default blue and underlined).
 
   The Cascade styles is applied according to:
-  Importance                          - Specificity                            - Source Order
-  1 User!important                    1 Inline Styles
-  2 Author!important                  2 IDs
-  3 Author declaration                3 Classes, pseudo-classes, attribute
-  4 User declaration                  4 Elements, pseudo-elements
-  5 Default browser declarations
+  * Importance
+  1. User!important
+  2. Author!important
+  3. Author declaration
+  4. User declaration
+  5. Default browser declarations
+
+  * Specificity  
+  1. Inline Styles
+  2. IDs
+  3. Classes, pseudo-classes, attributes
+  4. Elements, pseudo-elements
+
+  * Source Order
 
   If there is conflicting declarations with the same importance (it normally happen with the author 
   declaration), we need to calculate the specifity of it.
