@@ -2,7 +2,7 @@ We can define lengths and font-sizes using relativity units em & rem.
 
 Considering the code below, the padding will be 32px, because when we use "em" for length it means that the value will be x * the value of the font-size of the current element.
 
-`.myClass {`
+`.myClass {`<br />
   `font-size: 16px;`
   `padding: 2em;`
 `}`
